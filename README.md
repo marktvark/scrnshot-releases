@@ -1,5 +1,7 @@
 # scrnShot releases
 
+![scrnShot: select a region, then copy, save or edit the screenshot](scrnShot-hero.png)
+
 Builds of **scrnShot**, a small screenshot tool for Windows 10 and 11 by Marek Veselý. This repository holds only the
 released files, no source code.
 
