@@ -68,5 +68,6 @@ more options**. With several images selected, the shadow is added to all of them
 ## Updates
 
 The installed scrnShot looks for a new release here, downloads it in the background and offers **Restart to update**.
-Nothing is installed without your click. Every release's `latest.yml` is signed with the author's key, and scrnShot
+Nothing is installed without your click. Every [release](https://github.com/marktvark/scrnshot-releases/releases)
+says what it brings. Every release's `latest.yml` is signed with the author's key, and scrnShot
 ignores a release without a valid signature.
